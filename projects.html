@@ -3,194 +3,272 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
+    <title>Projects | Prakhar Gupta</title>
     <meta name="description" content="Web portfolio of Prakhar Gupta, a PhD student specializing in robotics, autonomous vehicles, learning-based control, and motion planning. Explore research, projects, and publications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/stylesProjects.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-
 </head>
-<body>
+<body class="page-projects">
 
-    <header>
-        <h3><a href="index.html">Prakhar Gupta</a></h3>
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span>
+                <span class="brand-name">Prakhar Gupta</span>
+                <span class="brand-role">Robotics Controls &amp; Learning</span>
+            </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav">
             <ul>
-                <li><a href="index.html">About Me</a></li>
-                <li><a href="projects.html">Projects</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
                 <li><a href="publications.html">Publications</a></li>
-                <!-- <li><a href="/_pages/publication.html">Publications</a></li> -->
-                <!-- <li><a href="/_pages/awards.html">Awards</a></li> -->
-                <!-- <li><a href="cv.html">CV</a></li> -->
+                <li><a href="./assets/PrakharGupta_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
             </ul>
         </nav>
     </header>
-    
-    <footer>
-        <nav>
-            <ul>
-                <li>&copy; 2024 Prakhar Gupta. All rights reserved.</li>
-            </ul>
-        </nav>
-      </footer>
 
+    <nav class="side-nav" aria-label="On this page">
+        <a href="#learning-augmented-mpc">Learning control</a>
+        <a href="#energy-efficient-driving">Cooperative driving</a>
+        <a href="#physics-gan">Physics GAN</a>
+        <a href="#deep-orange-13">Deep Orange</a>
+        <a href="#road-monitoring">Road monitoring</a>
+        <a href="#hexapod">Hexapod</a>
+    </nav>
 
-    <main>
+    <div class="wrap page-wrap">
+        <div class="page-intro">
+            <p class="kicker">Robotics Controls &amp; Learning</p>
+            <h1>Projects</h1>
+        </div>
 
-    <section>
+        <!--
+          To add a project: copy an article below, give it a new id,
+          add a matching link in the side nav, and put figures or videos
+          in .project-media, each with a figcaption. Add media-left on .project-layout to swap sides.
+          Leave out .project-media when there is no figure.
+        -->
+        <article class="project-article" id="learning-augmented-mpc">
+            <h2>Learning Augmented Model-Based Optimization Controls (2022-2026)</h2>
 
-        <h2>Learning Augmented Model-Based Optimization Controls (2022-2026)</h2>
-        
-        <p><strong><u>Problem statement</u>:</strong> Off-road autonomy missions face many unknown terrains and dynamics where nominal models for mobility controls do not suffice. Can we utilize reinforcement learning to enable fast adaptation of MPC and life-long learning for performant vehicle controls?</p>
-        <p><strong><u>Approach</u>:</strong> Vision informed residual learning</p>
+            <div class="callout">
+                <p><strong><u>Problem statement</u>:</strong> Off-road autonomy missions face many unknown terrains and dynamics where nominal models for mobility controls do not suffice. Can we utilize reinforcement learning to enable fast adaptation of MPC and life-long learning for performant vehicle controls?</p>
+                <p><strong><u>Approach</u>:</strong> Vision informed residual learning</p>
+            </div>
 
-        <ul>
-            <li>Reducing data dependency by leveraging nominal models and increasing generalization of the controller across different driving conditions</li>
-            <li>Formulating and investigating hybrid reinforcement learning control architecture to handle modeling mismatches and unmodeled system dynamics<br>
-                <!-- <div style="background-color: white; display: inline-block; padding: 10px;">
-                    <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC" width=100% max-width=500px>
-                </div> -->
-                <div class="image-container">
-                    <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC">
+            <div class="project-layout">
+                <div class="project-copy">
+                    <ul>
+                        <li>Reducing data dependency by leveraging nominal models and increasing generalization of the controller across different driving conditions</li>
+                        <li>Formulating and investigating hybrid reinforcement learning control architecture to handle modeling mismatches and unmodeled system dynamics</li>
+                        <li>The results show that learning augmented controls not only outperform model based (MPC) a purely learnt (AC) controllers across previously unseen scenarios, but also improve smoothness of control.</li>
+                        <li>Using vision foundation models to inform offline and online life-long learning for adaptation to tasks and terrains</li>
+                        <li>Validating in simulation and on a drive-by-wire Polaris RZR vehicle on off-road terrains</li>
+                    </ul>
+                    <div class="project-meta">
+                        <p><strong>Advisor:</strong> <a target="_blank" rel="noopener" href="https://sites.google.com/view/cra-lab/welcome?authuser=0">Dr. Yunyi Jia</a>, Associate Professor, Clemson University</p>
+                        <p><strong>Funding:</strong> Department of Defense through VIPR-GS</p>
+                    </div>
                 </div>
-            <li>The results show that learning augmented controls not only outperform model based (MPC) a purely learnt (AC) controllers across previously unseen scenarios, but also improve smoothness of control.<br>
-                <div class="image-container">
-                <img src="images/ComparisonStats_icra.png" alt="Statistics for AC3MPC" style="width: 100%; max-width: 700px;">
-            </div>
-            </li>
-            <li>Using vision foundation models to inform offline and online life-long learning for adaptation to tasks and terrains</li>
-            <li>Validating in simulation and on a drive-by-wire Polaris RZR vehicle on off-road terrains<br>
-                <!-- (<a href="https://drive.google.com/file/d/16iGDZUhORoUeUQKTEyXh66w7balQFM2e/view?usp=drive_link">Off-road Autonomous Video</a>) -->
-            <iframe src="https://drive.google.com/file/d/1dY2So-o7_kiHzgrjSi2u_nErWJxI4hsM/preview" width="350" height="200" allow="autoplay" frameborder="0"></iframe>
-            <iframe src="https://drive.google.com/file/d/16iGDZUhORoUeUQKTEyXh66w7balQFM2e/preview" width="350" height="200" allow="autoplay" frameborder="0"></iframe>  
-            </li>
-        </ul>
-
-        <p><strong>Advisor:</strong> <a target="_blank" href="https://sites.google.com/view/cra-lab/welcome?authuser=0">Dr. Yunyi Jia</a>, Associate Professor, Clemson University</p>
-        <p><strong>Funding:</strong> Department of Defense through VIPR-GS</p>
-
-    </section>
-
-
-    <section>
-        <h2>Energy Efficient Cooperative Autonomous Driving (2022-2024)</h2>
-        <p><strong><u>Problem statement</u>:</strong> How can we improve energy efficiency for urban driving corridors using V2X?</p>
-        <p><strong><u>Approach</u>:</strong> Constrianed optimal control.</p>
-
-        <ul>
-            <li>Research aimed to improve energy efficiency through V2V, V2I connectivity by informing lane switching and acceleration strategy on connected traffic corridors</li>
-            <li>Experimental results on an in-house drive-by-wire Mazda CX7 showed up to 36% improvements</li>
-            <li>Expert skills for on-vehicle control deployment using real-time solvable MPC with efficient vehicle model and other state-of-the-art controllers<br>
-                <div class="image-container">
-                    <img src="images/xil_anl.png" alt="XiL setup for CAV control and planning">
+                <div class="project-media">
+                    <figure>
+                        <div class="image-container">
+                            <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC">
+                        </div>
+                        <figcaption>Actor-critic cooperative compensation to model predictive control</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="image-container">
+                            <img src="images/ComparisonStats_icra.png" alt="Statistics for AC3MPC">
+                        </div>
+                        <figcaption>Tracking error and control smoothness comparison</figcaption>
+                    </figure>
+                    <div class="media-row">
+                        <figure>
+                            <iframe src="https://drive.google.com/file/d/1dY2So-o7_kiHzgrjSi2u_nErWJxI4hsM/preview" allow="autoplay" title="Off-road validation"></iframe>
+                            <figcaption>Off-road validation</figcaption>
+                        </figure>
+                        <figure>
+                            <iframe src="https://drive.google.com/file/d/16iGDZUhORoUeUQKTEyXh66w7balQFM2e/preview" allow="autoplay" title="Off-road autonomous video"></iframe>
+                            <figcaption>Off-road autonomous, Polaris RZR</figcaption>
+                        </figure>
+                    </div>
                 </div>
-            </li>
-            <li>Collaborators: This work was led by many researchers including Jihun Han, Tyler Ard, Tony Wang</li>
-        </ul>
-        <p><strong>Advisors:</strong> Dr. Yunyi Jia, <a target="_blank" href="https://scholar.google.com/citations?user=sXBWHH4AAAAJ&hl=en">Dr. Ardalan Vahidi</a>, Clemson University</p>
-        <p><strong>Funding:</strong> Department of Energy through Argonne National Laboratory</p>
-    </section>
-
-        <!-- <br><br><br> -->
-    <section>
-        <h2> Physics Conditioned GAN for Video Frame Prediction </h2>
-
-        <p><strong><u>Problem statement</u>:</strong> How can physics constraints improve generative predictions for urban autonomous driving?</p>
-        <p><strong><u>Approach</u>:</strong> Physics conditioned GAN.</p>
-
-        <p> We build upon the ideas from Retrospective Cycle GAN (Kwon et al). They established great performance compared to the SOTA with their forward and backward temporal consistency idea for training the generator. However, they do not consider any conditioning on physics or restrict the movement of pixels explicitly. We ask the following question: "Can we improve blurring in longer term predictions through the use of physics constraints?" </p>
-        <p> Future Video Frame Prediction performance with conditional Generative Adversarial Network (GAN) is shown below. More details can be found on the <a target="_blank" href="https://pgupta2050.github.io/conditional_rcgan/">project webpage</a>    </p>
-        <p> Tools used: PyTorch, sklearn etc.</p>
-
-        <ol>
-            <!-- <embed src="https://pgupta2050.github.io/conditional_rcgan/" style="width:100%; height: 400px; max-width: 700px;"> -->
-            <div class="image-container">
-                <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/rcgan_kine_loss1.png" alt="Architecture of the project" style="width: 100%; max-width: 700px;">
             </div>
-            <div class="image-container">
-                <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/result_0.png" alt="Architecture of the project" style="width: 100%; max-width: 700px;">
-            </div>
-            <div class="image-container">
-                <a href="https://pgupta2050.github.io/conditional_rcgan/" target="_blank"> 
-                    <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/results_e99.png" alt="Thumbnail of the project page" style="width: 100%; max-width: 700px; cursor: pointer;">
-                </a>
+        </article>
+
+        <article class="project-article" id="energy-efficient-driving">
+            <h2>Energy Efficient Cooperative Autonomous Driving (2022-2024)</h2>
+            <div class="callout">
+                <p><strong><u>Problem statement</u>:</strong> How can we improve energy efficiency for urban driving corridors using V2X?</p>
+                <p><strong><u>Approach</u>:</strong> Constrianed optimal control.</p>
             </div>
 
-        </ol>  
-    </section>
+            <div class="project-layout media-left">
+                <div class="project-copy">
+                    <ul>
+                        <li>Research aimed to improve energy efficiency through V2V, V2I connectivity by informing lane switching and acceleration strategy on connected traffic corridors</li>
+                        <li>Experimental results on an in-house drive-by-wire Mazda CX7 showed up to 36% improvements</li>
+                        <li>Expert skills for on-vehicle control deployment using real-time solvable MPC with efficient vehicle model and other state-of-the-art controllers</li>
+                        <li>Collaborators: This work was led by many researchers including Jihun Han, Tyler Ard, Tony Wang</li>
+                    </ul>
+                    <div class="project-meta">
+                        <p><strong>Advisors:</strong> Dr. Yunyi Jia, <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=sXBWHH4AAAAJ&hl=en">Dr. Ardalan Vahidi</a>, Clemson University</p>
+                        <p><strong>Funding:</strong> Department of Energy through Argonne National Laboratory</p>
+                    </div>
+                </div>
+                <div class="project-media">
+                    <figure>
+                        <div class="image-container">
+                            <img src="images/xil_anl.png" alt="XiL setup for CAV control and planning">
+                        </div>
+                        <figcaption>X-in-the-loop setup for connected and autonomous vehicle control</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
 
+        <article class="project-article" id="physics-gan">
+            <h2>Physics Conditioned GAN for Video Frame Prediction</h2>
 
-        <!-- <br><br><br> -->
-    <section>
-        <h2>Deep Orange 13 (2021-2022)</h2>
-        
+            <div class="callout">
+                <p><strong><u>Problem statement</u>:</strong> How can physics constraints improve generative predictions for urban autonomous driving?</p>
+                <p><strong><u>Approach</u>:</strong> Physics conditioned GAN.</p>
+            </div>
+
+            <div class="project-layout">
+                <div class="project-copy">
+                    <p>We build upon the ideas from Retrospective Cycle GAN (Kwon et al). They established great performance compared to the SOTA with their forward and backward temporal consistency idea for training the generator. However, they do not consider any conditioning on physics or restrict the movement of pixels explicitly. We ask the following question: "Can we improve blurring in longer term predictions through the use of physics constraints?"</p>
+                    <p>Future Video Frame Prediction performance with conditional Generative Adversarial Network (GAN) is shown below. More details can be found on the <a target="_blank" rel="noopener" href="https://pgupta2050.github.io/conditional_rcgan/">project webpage</a></p>
+                    <p>Tools used: PyTorch, sklearn etc.</p>
+                </div>
+                <div class="project-media">
+                    <figure>
+                        <div class="image-container">
+                            <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/rcgan_kine_loss1.png" alt="Architecture of the project">
+                        </div>
+                        <figcaption>Architecture with physics conditioning</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="image-container">
+                            <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/result_0.png" alt="Architecture of the project">
+                        </div>
+                        <figcaption>Prediction result</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="image-container">
+                            <a href="https://pgupta2050.github.io/conditional_rcgan/" target="_blank" rel="noopener">
+                                <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/results_e99.png" alt="Thumbnail of the project page">
+                            </a>
+                        </div>
+                        <figcaption>Longer-horizon prediction results</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-article" id="deep-orange-13">
+            <h2>Deep Orange 13 (2021-2022)</h2>
+
+            <div class="project-layout media-left">
+                <div class="project-copy">
+                    <ul>
+                        <li>Utilized systems engineering principles to arrive at engineering requirements for mission critical needs.</li>
+                        <li>Implemented fully autonomous navigation for off-road driving using cameras, lidars, GNSS over ROS (Robot Operating Software) on small and full-scale platforms</li>
+                        <li>Designed and developed in-house Drive-by-Wire vehicle controls architecture using New Eagle Raptor controller and ROS with C++ and Python</li>
+                        <li>Model based control and logic development in MATLAB/Simulink for embedded deployment on-board</li>
+                        <li>H-i-L and S-i-L testing for vehicle controls</li>
+                        <li>Communications and vehicle networking using CAN, Ethernet, wireless short-range communications</li>
+                        <li> Autonomous Driving:</li>
+                        <li> Manned Autonomous:</li>
+                    </ul>
+                    <div class="project-meta">
+                        <p><strong>Advisor:</strong> <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=6161b6wAAAAJ&hl=en">Dr. Chris Paredis</a>, Professor Emeritus, Clemson University</p>
+                        <p><strong>Funding:</strong> Department of Defense through VIPR-GS</p>
+                    </div>
+                </div>
+                <div class="project-media">
+                    <div class="media-row">
+                        <figure>
+                            <video controls autoplay loop muted playsinline src="images/brakes_hil_do13.mp4?v=2" title="video player"></video>
+                            <figcaption>H-i-L testing for vehicle controls</figcaption>
+                        </figure>
+                        <figure>
+                            <video controls autoplay loop muted playsinline src="images/do_autonomy.mp4?v=2" title="video player"></video>
+                            <figcaption>Autonomous driving</figcaption>
+                        </figure>
+                    </div>
+                    <div class="media-row">
+                        <figure>
+                            <iframe src="https://www.youtube.com/embed/-3aHWvhB948?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=-3aHWvhB948&amp;rel=0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Unmanned autonomous</figcaption>
+                        </figure>
+                        <figure>
+                            <iframe src="https://drive.google.com/file/d/1lENI4qCQLdiGndaWNEGr-9OBTlcZHGf_/preview" allow="autoplay" title="Manned autonomous"></iframe>
+                            <figcaption>Manned autonomous</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-article" id="road-monitoring">
+            <h2>Collaborative Monitoring of Road Conditions (2021-2022)</h2>
+
+            <div class="project-layout">
+                <div class="project-copy">
+                    <ul>
+                        <li>Research aims to utilize deep learning and cloud architecture to augment road condition monitoring</li>
+                        <li>Object detection neural networks were trained to identify road defects that need attention using just smartphone sensors like IMU and camera.
+                            <div class="note-links">
+                                <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1S48DQnX5d-AH48jrjvJPd43R-VvrYvMR/view?usp=sharing">Best Poster Award</a>
+                            </div>
+                        </li>
+                        <li>Research poster:</li>
+                    </ul>
+                    <div class="project-meta">
+                        <p><strong>Advisor:</strong> Dr. Yunyi Jia, Clemson University</p>
+                        <p><strong>Funding:</strong> SC Department of Transportation</p>
+                    </div>
+                </div>
+                <div class="project-media">
+                    <figure class="poster-figure">
+                        <a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1W1pB7dkXxBn3p03qk3-6ws8ii_1h-P2S/view">
+                            <img src="https://drive.google.com/thumbnail?id=1W1pB7dkXxBn3p03qk3-6ws8ii_1h-P2S&amp;sz=w1600" alt="Research poster">
+                        </a>
+                        <figcaption>Research poster</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-article" id="hexapod">
+            <h2>Hexapod Inverse Kinematics (2021)</h2>
+            <div class="project-layout">
+                <div class="project-copy">
+                    <div class="project-meta">
+                        <p><strong>Advisor:</strong> <a target="_blank" rel="noopener" href="https://sites.google.com/view/armlab-cuicar/">Dr. Venkat Krovi</a>, Professor, Clemson University</p>
+                    </div>
+                    <ul>
+                        <li>Implemented a planar cable robot and designed a controller using Quanser’s Hexapod hardware in HiL simulation</li>
+                        <li>Formulated inverse and forward kinematics for the cable robot</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <footer class="site-footer">
         <ul>
-            <li>Utilized systems engineering principles to arrive at engineering requirements for mission critical needs.</li>
-            <li>Implemented fully autonomous navigation for off-road driving using cameras, lidars, GNSS over ROS (Robot Operating Software) on small and full-scale platforms</li>
-            <li>Designed and developed in-house Drive-by-Wire vehicle controls architecture using New Eagle Raptor controller and ROS with C++ and Python</li>
-            <li>Model based control and logic development in MATLAB/Simulink for embedded deployment on-board</li>
-            <li>H-i-L and S-i-L testing for vehicle controls
-                <ol>
-                <iframe style=" height:auto; max-width: 600px; aspect-ratio: 2.35 / 1 ;" src="images/brakes_hil_do13.mp4" title="video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe> 
-                </ol>
-            </li>
-            <li>Communications and vehicle networking using CAN, Ethernet, wireless short-range communications</li>
-            <!-- <li>Autonomous Driving: <a target="_blank" href="https://youtu.be/-3aHWvhB948?si=D0msltdSMgwJUbz3">Unmanned Autonomous Deep Orange 13-14</a>, <a href="https://drive.google.com/file/d/1lENI4qCQLdiGndaWNEGr-9OBTlcZHGf_/view?usp=sharing">Manned Autonomous</a></li> -->
-            <li> Autonomous Driving:
-                <ol> 
-                    <iframe src="images/do_autonomy.mp4" title="video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
-                    <iframe src="https://www.youtube.com/embed/-3aHWvhB948?si=nxTh78r6tBTcewFl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    
-                    <!-- <iframe src="https://www.youtube.com/embed/B7_-ia0J6QU?si=_3jAVg8k1q66tMSX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  -->
-                    
-                </ol>
-            </li>
-            <li> Manned Autonomous: 
-                <ol>
-                    <iframe src="https://drive.google.com/file/d/1lENI4qCQLdiGndaWNEGr-9OBTlcZHGf_/preview" width="300" height="200" allow="autoplay" frameborder="0" ></iframe>
-                </ol>
-            </li>
+            <li>&copy; 2024 Prakhar Gupta. All rights reserved.</li>
         </ul>
-        <p><strong>Advisor:</strong> <a target="_blank" href="https://scholar.google.com/citations?user=6161b6wAAAAJ&hl=en">Dr. Chris Paredis</a>, Professor Emeritus, Clemson University</p>
-        <p><strong>Funding:</strong> Department of Defense through VIPR-GS</p>
-    </section>
-
-
-
-    <section>
-        <h2>Collaborative Monitoring of Road Conditions (2021-2022)</h2>
-        
-        <ul>
-            <li>Research aims to utilize deep learning and cloud architecture to augment road condition monitoring</li>
-            <li>Object detection neural networks were trained to identify road defects that need attention using just smartphone sensors like IMU and camera. 
-                <ol>
-                    <a target="_blank" href="https://drive.google.com/file/d/1S48DQnX5d-AH48jrjvJPd43R-VvrYvMR/view?usp=sharing">Best Poster Award</a>
-                </ol>
-            </li>
-            <li>
-                Research poster:<br>
-                <iframe src="https://drive.google.com/file/d/1W1pB7dkXxBn3p03qk3-6ws8ii_1h-P2S/preview" 
-                            style="width:100%; height:100%; max-width: 100%;" 
-                            allow="autoplay"></iframe>
-
-            </li>
-            
-        </ul>
-        <p><strong>Advisor:</strong> Dr. Yunyi Jia, Clemson University</p>
-        <p><strong>Funding:</strong> SC Department of Transportation</p>
-    </section>
-
-
-    <section>
-        <h2>Hexapod Inverse Kinematics (2021)</h2>
-        <p><strong>Advisor:</strong> <a target="_blank" href="https://sites.google.com/view/armlab-cuicar/">Dr. Venkat Krovi</a>, Professor, Clemson University</p>
-        <ul>
-            <li>Implemented a planar cable robot and designed a controller using Quanser’s Hexapod hardware in HiL simulation</li>
-            <li>Formulated inverse and forward kinematics for the cable robot</li>
-        </ul>
-    </section>
-
-    </main>
-
- 
+    </footer>
+    <script src="js/site.js?v=3"></script>
 </body>
 </html>

@@ -6,233 +6,206 @@
     <title>Prakhar Gupta | Robotics & Autonomy Research Engineer</title>
     <meta name="description" content="Web portfolio of Prakhar Gupta, a PhD student specializing in robotics, autonomous vehicles, learning-based control, and motion planning. Explore research, projects, and publications.">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <!-- <script src="/js/loadHeader.js" defer></script>     -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="byd3VuKu22CjFhXktkBC2W7WZqcwpmbpQOUcaCdyqfM" />
-    
 </head>
-
-
 <body>
 
-    <header>
-        <h3><a href="index.html">Prakhar Gupta</a></h3>
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span>
+                <span class="brand-name">Prakhar Gupta</span>
+                <span class="brand-role">Robotics Controls &amp; Learning</span>
+            </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav">
             <ul>
-                <!-- <li><a href="index.html">About Me</a></li> -->
+                <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="publications.html">Publications</a></li>
-                <!-- <li><a href="/_pages/publication.html">Publications</a></li> -->
-                <!-- <li><a href="/_pages/awards.html">Awards</a></li> -->
-                <!-- <li><a href="cv.html">CV</a></li> -->
+                <li><a href="./assets/PrakharGupta_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
             </ul>
         </nav>
     </header>
-    <footer>
-        <nav>
-            <ul>
-                <!-- <li>
-                    Social links: 
-                    <a target="_blank"  href="https://www.linkedin.com/in/prakharkalyangupta/" target="_blank" class="social-link linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>, 
-                    <a target="_blank" href="https://github.com/pgupta2050" target="_blank" class="social-link github"><i class="fab fa-github"></i> GitHub</a>     
-                </li> -->
-                <li>&copy; 2024 Prakhar Gupta. All rights reserved.</li>
+
+    <nav class="side-nav" aria-label="On this page">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#papers">Papers</a>
+        <a href="#awards">Awards</a>
+    </nav>
+
+    <div class="hero-wrap" id="about">
+        <div class="wrap">
+            <section class="hero">
+                <div class="hero-head">
+                    <p class="kicker">Robotics Controls &amp; Learning</p>
+                    <h1>Prakhar Gupta</h1>
+                </div>
+                <div class="hero-body">
+                    <div class="hero-copy">
+                        <div class="about">
+                        <p>I am a Ph.D student at Clemson University International Center for Automotive Research and my research focus is robotics/vehicle autonomy and controls.</p>
+                        <p>Specifically, I study combined utilization of model-based and deep learning-based control techniques to improve vehicle behavior under unknowns. I do autonomy algorithm development, deployment and validation on real full-scale vehicles and robotic platforms utilizing ROS/ROS2. Through leadership roles in industry and research oriented projects, I have developed a solid understanding of systems level engineering, integration and architectures needed for real-world deployment.</p>
+                        <p>My recent work on learning-augmented model predictive control has appeared at ICRA 2025 and ACC 2026.
+                            You can view my key projects below, and my condensed resume can be found here: <a href="./assets/PrakharGupta_Resume.pdf" target="_blank" rel="noopener">Resume</a>.
+                        </p>
+                        <p class="socials">
+                            <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/prakharkalyangupta/" class="social-link linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                            <a target="_blank" rel="noopener" href="https://github.com/pgupta2050" class="social-link github"><i class="fab fa-github"></i> GitHub</a>
+                            <a target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=36H7vbQAAAAJ&hl=en" class="social-link scholar"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+                        </p>
+                        </div>
+                    </div>
+                    <div class="portrait-wrap">
+                        <img src="images/PrakharGupta.jpg" alt="XiL setup for CAV control and planning">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <section class="skills-band" id="skills">
+        <div class="wrap">
+            <h2>Key Skills &amp; Experience</h2>
+            <div class="skill-grid">
+                <div class="skill-card">
+                    <h3>Robotics &amp; Autonomy</h3>
+                    <div class="skill-badges">
+                        <span class="skill">Learning for Controls</span>
+                        <span class="skill">Optimal Controls</span>
+                        <span class="skill">Vehicle Autonomy</span>
+                        <span class="skill">Motion Planning</span>
+                        <span class="skill">Reinforcement Learning</span>
+                        <span class="skill">Sim2Real</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>System &amp; Deployment</h3>
+                    <div class="skill-badges">
+                        <span class="skill">HiL / ViL</span>
+                        <span class="skill">Drive-by-Wire</span>
+                        <span class="skill">Systems Integration</span>
+                        <span class="skill">Real-Time systems</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools &amp; Platforms</h3>
+                    <div class="skill-badges">
+                        <span class="skill">ROS, ROS2</span>
+                        <span class="skill">Linux</span>
+                        <span class="skill">C++ / Python</span>
+                        <span class="skill">Pytorch</span>
+                        <span class="skill">Git</span>
+                        <span class="skill">Simulink / MATLAB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap">
+        <section class="block" id="projects">
+            <div class="section-head">
+                <h2 class="section-title">Selected Projects</h2>
+                <a class="section-link" href="projects.html">All projects</a>
+            </div>
+            <div class="brief-grid">
+                <a class="brief" href="projects.html#learning-augmented-mpc">
+                    <div class="brief-media">
+                        <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC">
+                    </div>
+                    <span class="brief-index">01</span>
+                    <h3>Learning Augmented Model-Based Optimization Controls (2022-2026)</h3>
+                    <p><strong><u>Problem statement</u>:</strong> Off-road autonomy missions face many unknown terrains and dynamics where nominal models for mobility controls do not suffice. Can we utilize reinforcement learning to enable fast adaptation of MPC and life-long learning for performant vehicle controls?</p>
+                    <p><strong><u>Approach</u>:</strong> Vision informed residual learning</p>
+                    <span class="brief-go">View project</span>
+                </a>
+
+                <a class="brief" href="projects.html#energy-efficient-driving">
+                    <div class="brief-media">
+                        <img src="images/xil_anl.png" alt="XiL setup for CAV control and planning">
+                    </div>
+                    <span class="brief-index">02</span>
+                    <h3>Energy Efficient Cooperative Autonomous Driving (2022-2024)</h3>
+                    <p><strong><u>Problem statement</u>:</strong> How can we improve energy efficiency for urban driving corridors using V2X?</p>
+                    <p><strong><u>Approach</u>:</strong> Constrianed optimal control.</p>
+                    <span class="brief-go">View project</span>
+                </a>
+
+                <a class="brief" href="projects.html#physics-gan">
+                    <div class="brief-media">
+                        <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/results_e99.png" alt="Thumbnail of the project page">
+                    </div>
+                    <span class="brief-index">03</span>
+                    <h3>Physics Conditioned GAN for Video Frame Prediction</h3>
+                    <p><strong><u>Problem statement</u>:</strong> How can physics constraints improve generative predictions for urban autonomous driving?</p>
+                    <p><strong><u>Approach</u>:</strong> Physics conditioned GAN.</p>
+                    <span class="brief-go">View project</span>
+                </a>
+
+                <a class="brief" href="projects.html#deep-orange-13">
+                    <span class="brief-index">04</span>
+                    <h3>Deep Orange 13 (2021-2022)</h3>
+                    <ul>
+                        <li>Utilized systems engineering principles to arrive at engineering requirements for mission critical needs.</li>
+                        <li>Implemented fully autonomous navigation for off-road driving using cameras, lidars, GNSS over ROS (Robot Operating Software) on small and full-scale platforms</li>
+                        <li>Designed and developed in-house Drive-by-Wire vehicle controls architecture using New Eagle Raptor controller and ROS with C++ and Python</li>
+                        <li>Model based control and logic development in MATLAB/Simulink for embedded deployment on-board</li>
+                        <li>H-i-L and S-i-L testing for vehicle controls</li>
+                        <li>Communications and vehicle networking using CAN, Ethernet, wireless short-range communications</li>
+                    </ul>
+                    <span class="brief-go">View project</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="block" id="papers">
+            <div class="section-head">
+                <h2 class="section-title">Selected Publications</h2>
+                <a class="section-link" href="publications.html">All publications</a>
+            </div>
+            <ul class="papers">
+                <li>
+                    <div class="paper">
+                        <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2503.00577">Actor-Critic Cooperative Compensation to Model Predictive Control for Off-Road Autonomous Vehicles Under Unknown Dynamics</a>
+                    </div>
+                    <em>Prakhar Gupta, Jonathon M. Smereka, Yunyi Jia</em><br>
+                    IEEE International Conference on Robotics and Automation (ICRA), 2025.
+                </li>
+                <li>
+                    <div class="paper">
+                        <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2408.09253">Reinforcement Learning Compensated Model Predictive Control for Off-road Driving on Unknown Deformable Terrain</a>
+                    </div>
+                    <em>Prakhar Gupta, Jonathon M. Smereka, Yunyi Jia</em><br>
+                    arXiv preprint, ACC 2026.
+                </li>
+                <li>
+                    <div class="paper">
+                        <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2609.10232">Mitigating Degradation Attacks in Cooperative Autonomous Driving via Intention Sharing: A Vehicle-in-the-Loop Study</a>
+                    </div>
+                    <em>Prakhar Gupta, Tyler Ard, Rongyao Wang, Jagruti Sahoo, Judith Mwakalonge, Ardalan Vahidi, Yunyi Jia</em><br>
+                    IEEE Transactions on Vehicular Technology, 2026.
+                </li>
             </ul>
-        </nav>
-      </footer>
-
-    <main>
-
-        <section>
-            <div class="container">
-                
-                <div class="left">
-                    <h2 style="text-align: center; color: #C6C5B9;" >About Me</h2>
-                    <p style="text-align: justify;"> I am a Ph.D student at Clemson University International Center for Automotive Research and my research focus is robotics/vehicle autonomy and controls. </p>
-                    <p style="text-align: justify;">
-                        Specifically, I study combined utilization of model-based and deep learning-based control techniques to improve vehicle behavior under unknowns. I do autonomy algorithm development, deployment and validation on real full-scale vehicles and robotic platforms utilizing ROS/ROS2. Through leadership roles in industry and research oriented projects, I have developed a solid understanding of systems level engineering, integration and architectures needed for real-world deployment.</p>
-                    <p style="text-align: justify;"> My recent work on learning-augmented model predictive control has appeared at ICRA 2025 and ACC 2026. 
-                        You can view my key projects below, and my condensed resume can be found here: <a href="./assets/PrakharGupta_Resume.pdf" target="_blank">Resume</a>
-                        <!-- ,and full CV  <a href="./assets/PrakharGupta_CV.pdf" target="_blank">CV</a> -->
-                        .
-                         <!-- and a shorter resume can be viewed <a href="assets/PrakharGupta_Resume.pdf">here</a>  -->
-                    </p>
-
-                    <p style="text-align: center; font-size: larger;"> <a target="_blank"  href="https://www.linkedin.com/in/prakharkalyangupta/" target="_blank" class="social-link linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a> 
-                            &emsp;
-                    <a target="_blank" href="https://github.com/pgupta2050" target="_blank" class="social-link github"><i class="fab fa-github"></i> GitHub</a>
-                            &emsp;
-                    <a target="_blank" href="https://scholar.google.com/citations?user=36H7vbQAAAAJ&hl=en" target="_blank" class="social-link scholar"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
-                    </p>
-                </div>
-
-                <div class="right">
-                    <img src="images/PrakharGupta.jpg" alt="XiL setup for CAV control and planning" width="180px" max-width="200px">
-                </div>
-            </div>
         </section>
 
-        <section>
-        
-            <div class="skills-container">
-                <h2 class="skills-heading">Key Skills & Experience</h2>
-
-                <div class="skill-category">Robotics & Autonomy</div>
-                <div class="skill-badges">
-                    <span class="skill">Learning for Controls</span>
-                    <span class="skill">Optimal Controls</span>
-                    <span class="skill">Vehicle Autonomy</span>
-                    <span class="skill">Reinforcement Learning</span>
-                    <span class="skill">Sim2Real</span>
-                </div>
-            
-                <div class="skill-category">System & Deployment</div>
-                <div class="skill-badges">
-                    <span class="skill">HiL / ViL</span>
-                    <span class="skill">Drive-by-Wire</span>
-                    <span class="skill">Systems Integration</span>
-                    <span class="skill">Real-Time systems</span>
-                </div>
-            
-                <div class="skill-category">Tools & Platforms</div>
-                <div class="skill-badges">
-                    <span class="skill">ROS, ROS2</span>
-                    <span class="skill">Linux</span>
-                    <span class="skill">C++ / Python</span>
-                    <span class="skill">Pytorch</span>
-                    <span class="skill">Git</span>
-                    <span class="skill">Simulink / MATLAB</span>
-                </div>
-            </div>
-
-        </section>
-
-        <section>
-            <h2 style="text-align: center;">Selected Projects</h2>
-
-            <article class="project">
-            <h3>Learning Augmented Model-Based Optimization Controls (2022-2026)</h3>
-        
-                <p><strong><u>Problem statement</u>:</strong> Off-road autonomy missions face many unknown terrains and dynamics where nominal models for mobility controls do not suffice. Can we utilize reinforcement learning to enable fast adaptation of MPC and life-long learning for performant vehicle controls?</p>
-                <p><strong><u>Approach</u>:</strong> Vision informed residual learning</p>
-
-                <ul>
-                    <li>Reducing data dependency by leveraging nominal models and increasing generalization of the controller across different driving conditions</li>
-                    <li>Formulating and investigating hybrid reinforcement learning control architecture to handle modeling mismatches and unmodeled system dynamics<br>
-                        <!-- <div style="background-color: white; display: inline-block; padding: 10px;">
-                            <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC" width=100% max-width=500px>
-                        </div> -->
-                        <div class="image-container">
-                            <img src="images/architecture.png" alt="Actor-Critic Cooperative Compensation to MPC">
-                        </div>
-                    <li>The results show that learning augmented controls not only outperform model based (MPC) a purely learnt (AC) controllers across previously unseen scenarios, but also improve smoothness of control.<br>
-                        <div class="image-container">
-                        <img src="images/ComparisonStats_icra.png" alt="Statistics for AC3MPC" style="width: 100%; max-width: 700px;">
-                    </div>
-                    </li>
-                    <li>Using vision foundation models to inform offline and online life-long learning for adaptation to tasks and terrains</li>
-                    <li>Validating in simulation and on a drive-by-wire Polaris RZR vehicle on off-road terrains<br>
-                        <!-- (<a href="https://drive.google.com/file/d/16iGDZUhORoUeUQKTEyXh66w7balQFM2e/view?usp=drive_link">Off-road Autonomous Video</a>) -->
-                    <iframe src="https://drive.google.com/file/d/1dY2So-o7_kiHzgrjSi2u_nErWJxI4hsM/preview" width="350" height="200" allow="autoplay" frameborder="0"></iframe>
-                    <iframe src="https://drive.google.com/file/d/16iGDZUhORoUeUQKTEyXh66w7balQFM2e/preview" width="350" height="200" allow="autoplay" frameborder="0"></iframe>  
-                    </li>
-                </ul>
-
-
-            </article>
-
-            <article class="project">
-                <h3>Energy Efficient Cooperative Autonomous Driving (2022-2024)</h3>
-                <p><strong><u>Problem statement</u>:</strong> How can we improve energy efficiency for urban driving corridors using V2X?</p>
-                <p><strong><u>Approach</u>:</strong> Constrianed optimal control.</p>
-
-                <ul>
-                    <li>Research aimed to improve energy efficiency through V2V, V2I connectivity by informing lane switching and acceleration strategy on connected traffic corridors</li>
-                    <li>Experimental results on an in-house drive-by-wire Mazda CX7 showed up to 36% improvements</li>
-                    <li>Expert skills for on-vehicle control deployment using real-time solvable MPC with efficient vehicle model and other state-of-the-art controllers<br>
-                        <div class="image-container">
-                            <img src="images/xil_anl.png" alt="XiL setup for CAV control and planning">
-                        </div>
-                    </li>
-                    <li>Collaborators: This work was led by many researchers including Jihun Han, Tyler Ard, Tony Wang</li>
-                </ul>
-
-            </article>
-
-            <article class="project">
-
-                <h3> Physics Conditioned GAN for Video Frame Prediction </h3>
-
-                <p><strong><u>Problem statement</u>:</strong> How can physics constraints improve generative predictions for urban autonomous driving?</p>
-                <p><strong><u>Approach</u>:</strong> Physics conditioned GAN.</p>
-
-                <p> We build upon the ideas from Retrospective Cycle GAN (Kwon et al). They established great performance compared to the SOTA with their forward and backward temporal consistency idea for training the generator. However, they do not consider any conditioning on physics or restrict the movement of pixels explicitly. We ask the following question: "Can we improve blurring in longer term predictions through the use of physics constraints?" </p>
-                <p> Future Video Frame Prediction performance with conditional Generative Adversarial Network (GAN) is shown below. More details can be found on the <a target="_blank" href="https://pgupta2050.github.io/conditional_rcgan/">project webpage</a>    </p>
-                <p> Tools used: PyTorch, sklearn etc.</p>
-
-                <ol>
-                    <!-- <embed src="https://pgupta2050.github.io/conditional_rcgan/" style="width:100%; height: 400px; max-width: 700px;"> -->
-                    <div class="image-container">
-                        <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/rcgan_kine_loss1.png" alt="Architecture of the project" style="width: 100%; max-width: 700px;">
-                    </div>
-                    <div class="image-container">
-                        <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/result_0.png" alt="Architecture of the project" style="width: 100%; max-width: 700px;">
-                    </div>
-                    <div class="image-container">
-                        <a href="https://pgupta2050.github.io/conditional_rcgan/" target="_blank"> 
-                            <img src="https://pgupta2050.github.io/conditional_rcgan/assets/images/results_e99.png" alt="Thumbnail of the project page" style="width: 100%; max-width: 700px; cursor: pointer;">
-                        </a>
-                    </div>
-
-                </ol>  
-                
-            </article>
-
-            <article class="project">
-
-                <h3>Deep Orange 13 (2021-2022)</h3>
-                
-                <ul>
-                    <li>Utilized systems engineering principles to arrive at engineering requirements for mission critical needs.</li>
-                    <li>Implemented fully autonomous navigation for off-road driving using cameras, lidars, GNSS over ROS (Robot Operating Software) on small and full-scale platforms</li>
-                    <li>Designed and developed in-house Drive-by-Wire vehicle controls architecture using New Eagle Raptor controller and ROS with C++ and Python</li>
-                    <li>Model based control and logic development in MATLAB/Simulink for embedded deployment on-board</li>
-                    <li>H-i-L and S-i-L testing for vehicle controls
-                        <ol>
-                        <iframe style=" height:auto; max-width: 600px; aspect-ratio: 2.35 / 1 ;" src="images/brakes_hil_do13.mp4" title="video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen> </iframe> 
-                        </ol>
-                    </li>
-                    <li>Communications and vehicle networking using CAN, Ethernet, wireless short-range communications</li>
-                    <!-- <li>Autonomous Driving: <a target="_blank" href="https://youtu.be/-3aHWvhB948?si=D0msltdSMgwJUbz3">Unmanned Autonomous Deep Orange 13-14</a>, <a href="https://drive.google.com/file/d/1lENI4qCQLdiGndaWNEGr-9OBTlcZHGf_/view?usp=sharing">Manned Autonomous</a></li> -->
-                    <li> Autonomous Driving:
-                        <ol> 
-                            <iframe src="images/do_autonomy.mp4" title="video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
-                            <iframe src="https://www.youtube.com/embed/-3aHWvhB948?si=nxTh78r6tBTcewFl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>    
-                            <!-- <iframe src="https://www.youtube.com/embed/B7_-ia0J6QU?si=_3jAVg8k1q66tMSX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  -->
-                            
-                        </ol>
-                    </li>
-                    <li> Manned Autonomous: 
-                        <ol>
-                            <iframe src="https://drive.google.com/file/d/1lENI4qCQLdiGndaWNEGr-9OBTlcZHGf_/preview" width="300" height="200" allow="autoplay" frameborder="0" ></iframe>
-                        </ol>
-                    </li>
-                </ul>
-
-            </article>
-
-
-        </section>
-
-        <section>
-            <h2>Fellowships and Awards</h2>
-            <table>
+        <section class="block" id="awards">
+            <h2 class="section-title">Fellowships and Awards</h2>
+            <table class="awards-table">
                 <thead>
                 <tr>
-                    <th>Year</th>
-                    <th>Award</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Award</th>
                 </tr>
                 </thead>
                 <tbody>
@@ -267,9 +240,13 @@
                 </tbody>
             </table>
         </section>
-        
-    </main>
+    </div>
 
-
+    <footer class="site-footer">
+        <ul>
+            <li>&copy; 2024 Prakhar Gupta. All rights reserved.</li>
+        </ul>
+    </footer>
+    <script src="js/site.js"></script>
 </body>
 </html>
